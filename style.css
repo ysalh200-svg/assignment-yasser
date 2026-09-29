@@ -1,325 +1,491 @@
+:root {
+  --bg: #0b0d10;
+  --surface: #14181d;
+  --surface-2: #1b2027;
+  --text: #ffffff;
+  --muted: #aab3bd;
+  --border: #303741;
+  --accent: #e6e6e6;
+  --max: 1200px;
+  --radius: 14px;
+}
+
+* {
+  box-sizing: border-box
+}
+
+html {
+  scroll-behavior: smooth
+}
+
 body {
-    font-family: Arial;
-    background-color: rgb(252, 209, 53);
-    margin: 0;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.6;
 }
 
-
-/* Navigation */
-
-nav {
-    background-color: rgb(255, 241, 185);
-    padding: 15px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    border-bottom: 1px solid black;
+img {
+  max-width: 100%;
+  display: block
 }
 
-
-/* Logo */
-
-.logo {
-    border: 2px solid rgb(0, 0, 0);
-    padding: 15px 25px;
-    font-size: 20px;
-    font-weight: bold;
-    text-align: center;
+a {
+  color: inherit
 }
 
-
-/* Menu */
-
-nav ul {
-    display: flex;
-    list-style: none;
-    gap: 20px;
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 10px;
+  z-index: 999;
+  background: #fff;
+  color: #000;
+  padding: 10px 14px;
+  border-radius: 8px
 }
 
-nav a {
-    color: black;
-    text-decoration: none;
+.skip-link:focus {
+  left: 10px
 }
-
-nav a:hover {
-    text-decoration: underline;
-}
-
-
-/* Menu Button */
-
-#menuButton {
-    display: none;
-    padding: 8px;
-}
-
-
-/* CV */
-
-.cv {
-    background-color: rgb(255, 241, 185);
-    width: 80%;
-    margin: 20px auto;
-    padding: 20px;
-}
-
-
-/* Header */
 
 header {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    border-bottom: 1px solid black;
-    padding-bottom: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(11, 13, 16, .94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  padding: 18px max(20px, calc((100% - var(--max))/2));
 }
 
-
-/* Profile Picture */
-
-.profile {
-    width: 140px;
-    height: 140px;
-    border-radius: 50%;
+header h1 {
+  margin: 0 0 12px;
+  font-size: clamp(1.6rem, 4vw, 2.3rem);
+  letter-spacing: .08em
 }
 
-
-/* Header Information */
-
-.header-info h1 {
-    margin-bottom: 5px;
+nav,
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px
 }
 
+nav a,
+.footer-links a,
+.genre-list a {
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
 
-/* Sections */
+nav a:hover,
+.footer-links a:hover,
+.genre-list a:hover {
+  background: var(--surface-2)
+}
+
+form {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px
+}
+
+input[type=search] {
+  width: 100%;
+  min-width: 0;
+  padding: 11px 13px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--text);
+  outline: none
+}
+
+input[type=search]:focus {
+  border-color: #8c96a3;
+  box-shadow: 0 0 0 3px rgba(140, 150, 163, .15)
+}
+
+button,
+.more-btn {
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--text);
+  color: #111;
+  padding: 10px 14px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.secondary-btn {
+  background: transparent;
+  color: var(--text)
+}
+
+.search-status {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: .9rem;
+  min-height: 1.4em
+}
+
+main {
+  max-width: var(--max);
+  margin: auto;
+  padding: 28px 20px
+}
 
 section {
-    margin-top: 30px;
+  scroll-margin-top: 145px;
+  padding: 30px 0;
+  border-bottom: 1px solid var(--border)
 }
 
-
-section h2 {
-    border-bottom: 1px solid black;
-    padding-bottom: 5px;
+h2 {
+  font-size: 1.8rem;
+  margin: 0 0 18px
 }
 
-
-
-/* Skills */
-
-#skills p {
-    display: inline-block;
-    border: 1px solid black;
-    padding: 8px;
-    margin-right: 5px;
+.genre-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px
 }
 
-
-/* Go To Top */
-
-#topButton {
-    position: fixed;
-    right: 20px;
-    bottom: 20px;
-    padding: 10px;
-    display: none;
+.genre-list a {
+  border: 1px solid var(--border);
+  background: var(--surface)
 }
 
-
-/* Mobile */
-
-@media (max-width: 600px) {
-
-    nav {
-        display: block;
-    }
-
-    #menuButton {
-        display: block;
-        margin-top: 10px;
-    }
-
-    nav ul {
-        display: none;
-        padding: 0;
-    }
-
-    nav ul.show {
-        display: block;
-    }
-
-    nav li {
-        margin: 10px 0;
-    }
-
-    header {
-        display: block;
-        text-align: center;
-    }
-
-    .cv {
-        width: 90%;
-    }
-
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px
 }
 
-
-/* ===================================================
-   Projects Carousel / Slideshow
-   =================================================== */
-
-.mySlides {
-    display: none;
+.movie-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: transform .2s ease, border-color .2s ease
 }
 
-.slideshow-container {
-    max-width: 100%;
-    position: relative;
-    margin: auto;
-    border: 1px solid black;
+.movie-box:hover {
+  transform: translateY(-3px);
+  border-color: #59636f
 }
 
-.slideshow-container img {
-    width: 100%;
-    display: block;
+.movie-box summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 0
 }
 
-/* Next & previous buttons */
-.prev,
-.next {
-    cursor: pointer;
-    position: absolute;
-    top: 50%;
-    width: auto;
-    padding: 16px;
-    margin-top: -22px;
-    color: white;
-    font-weight: bold;
-    font-size: 18px;
-    user-select: none;
-    text-decoration: none;
+.movie-box summary::-webkit-details-marker {
+  display: none
 }
 
-.next {
-    right: 0;
+.movie-box summary img {
+  width: 100%;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+  background: #252b33
 }
 
-.prev:hover,
-.next:hover {
-    background-color: rgba(0, 0, 0, 0.5);
+.movie-box summary h3 {
+  font-size: 1.05rem;
+  margin: 12px 14px 14px
 }
 
-/* Caption text */
-.text {
-    color: #f2f2f2;
-    background-color: rgba(0, 0, 0, 0.5);
-    font-size: 15px;
-    padding: 8px 12px;
-    position: absolute;
-    bottom: 8px;
-    width: 100%;
-    box-sizing: border-box;
-    text-align: center;
+.movie-box p {
+  margin: 0;
+  padding: 0 14px 10px;
+  color: var(--muted)
 }
 
-/* Number text (1/3 etc) */
-.numbertext {
-    color: #f2f2f2;
-    background-color: rgba(0, 0, 0, 0.5);
-    font-size: 12px;
-    padding: 8px 12px;
-    position: absolute;
-    top: 0;
+.movie-box p:last-child {
+  padding-bottom: 18px
 }
 
-/* The dots/bullets/indicators */
-.dots-container {
-    text-align: center;
-    padding: 10px;
-    background-color: rgb(255, 241, 185);
-    border: 1px solid black;
-    border-top: none;
+.more-btn {
+  display: inline-block;
+  margin-top: 18px
 }
 
-.dot {
-    cursor: pointer;
-    height: 15px;
-    width: 15px;
-    margin: 0 2px;
-    background-color: white;
-    border: 1px solid black;
-    border-radius: 50%;
-    display: inline-block;
+.movie-box[hidden] {
+  display: none
 }
 
-.dot.active {
-    background-color: black;
+footer {
+  max-width: var(--max);
+  margin: auto;
+  padding: 30px 20px 50px;
+  color: var(--muted)
 }
 
-/* Fading animation */
-.fade {
-    animation-name: fade;
-    animation-duration: 1s;
+.footer-links {
+  margin-bottom: 18px
 }
 
-@keyframes fade {
-    from { opacity: .4; }
-    to { opacity: 1; }
+footer p {
+  margin: 5px 0
 }
 
-
-/* ===================================================
-   Contact Form
-   =================================================== */
-
-#contactForm {
-    display: flex;
-    flex-direction: column;
-    max-width: 400px;
+@media (max-width:900px) {
+  .card-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
 }
 
-#contactForm label {
-    margin-top: 10px;
-    font-weight: bold;
+@media (max-width:560px) {
+  header {
+    position: static
+  }
+
+  main {
+    padding: 15px
+  }
+
+  section {
+    padding: 24px 0;
+    scroll-margin-top: 20px
+  }
+
+  .card-list {
+    grid-template-columns: 1fr
+  }
+
+  form {
+    flex-wrap: wrap
+  }
+
+  form button {
+    flex: 1
+  }
 }
 
-#contactForm input,
-#contactForm textarea {
-    padding: 8px;
-    margin-top: 5px;
-    border: 1px solid black;
-    font-family: Arial;
+@media (prefers-reduced-motion:reduce) {
+  html {
+    scroll-behavior: auto
+  }
+
+  .movie-box {
+    transition: none
+  }
 }
 
-#contactForm input:invalid,
-#contactForm textarea:invalid {
-    border-color: red;
+/* ================== Modal ================== */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: grid;
+  place-items: center;
+  padding: 20px;
 }
 
-#contactForm button {
-    margin-top: 15px;
-    padding: 10px;
-    border: 1px solid black;
-    background-color: rgb(252, 209, 53);
-    cursor: pointer;
-    width: fit-content;
+.modal[hidden] {
+  display: none;
 }
 
-#contactForm button:hover {
-    background-color: rgb(255, 241, 185);
+.modal-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, .75);
+  backdrop-filter: blur(4px);
 }
 
-#formStatus {
-    font-weight: bold;
+.modal-content {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  max-width: 900px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 24px;
+  animation: modalIn .25s ease;
 }
 
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(.97);
+  }
 
-/* ===================================================
-   Visitors
-   =================================================== */
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
 
-#visitors p {
-    display: inline-block;
-    border: 1px solid black;
-    padding: 8px;
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.modal-close:hover {
+  background: #2a3038;
+}
+
+.modal-body {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 22px;
+}
+
+.modal-body img {
+  width: 100%;
+  border-radius: 10px;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+}
+
+.modal-info h2 {
+  margin-top: 0;
+  color: var(--text);
+  border: none;
+}
+
+.modal-info p {
+  color: var(--muted);
+}
+
+#modal-meta {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0;
+  display: grid;
+  gap: 6px;
+}
+
+#modal-meta li {
+  color: var(--muted);
+  font-size: .92rem;
+}
+
+#modal-meta strong {
+  color: var(--text);
+}
+
+/* ===== التقييم بالنجوم ===== */
+.rating-section {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.rating-section h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.stars {
+  display: inline-flex;
+  gap: 4px;
+  font-size: 2rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.stars span {
+  color: #444;
+  transition: color .15s, transform .1s;
+}
+
+.stars span:hover,
+.stars span.hover,
+.stars span.active {
+  color: #f5c518;
+  transform: scale(1.1);
+}
+
+#rating-text {
+  margin: 8px 0;
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+@media (max-width: 640px) {
+  .modal-body {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-body img {
+    max-width: 200px;
+    margin: 0 auto;
+  }
+}
+/* ===== شارة "مُقيَّم" على البطاقة ===== */
+.movie-box {
+  position: relative; /* لضبط مكان الشارة */
+}
+
+.rated-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #f5c518;
+  color: #000;
+  font-size: .75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.5);
+  z-index: 5;
+  animation: badgeIn .25s ease;
+}
+
+.rated-badge::before {
+  content: "★";
+  font-size: .8rem;
+}
+
+@keyframes badgeIn {
+  from { opacity: 0; transform: scale(.6); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* نص التقييم أسفل الصورة مباشرة */
+.rated-info {
+  display: block;
+  text-align: center;
+  font-size: .8rem;
+  color: #f5c518;
+  padding: 6px 0 0;
+  font-weight: 600;
+}
+
+/* ===== زر Home المميز ===== */
+nav a.home-btn {
+  background: #ffffff;
+  color: #000 !important;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-right: 6px;
+}
+nav a.home-btn:hover {
+  background: #d9a900;
+  color: #000 !important;
 }

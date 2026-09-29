@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="TV Series film and TV reviews.">
+<title>TV Series | Film Reviews</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+<header>
+  <h1>FILM REVIEWS</h1>
+  <nav>
+<a href="index.html" class="home-btn">🏠 Home</a>
+    <a href="index.html#categories">Categories</a>
+    <a href="index.html#anime">Anime</a>
+    <a href="index.html#animation">Animation</a>
+    <a href="index.html#tv-series">TV Series</a>
+    <a href="index.html#movies">Movies</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+  <form id="search-form" role="search">
+    <input type="search" id="search" name="search" placeholder="Search TV series..." autocomplete="off" aria-label="Search TV series">
+    <button type="submit">Search</button>
+    <button type="button" id="clear-search" class="secondary-btn" hidden>Clear</button>
+  </form>
+  <p id="search-status" class="search-status" aria-live="polite"></p>
+</header>
+
+<main id="main-content">
+
+  <section id="categories">
+    <h2>Categories</h2>
+    <div class="genre-list">
+      <a href="#" data-genre="Action">Action</a>
+      <a href="#" data-genre="Adventure">Adventure</a>
+      <a href="#" data-genre="Crime">Crime</a>
+      <a href="#" data-genre="Drama">Drama</a>
+      <a href="#" data-genre="Fantasy">Fantasy</a>
+      <a href="#" data-genre="Mystery">Mystery</a>
+      <a href="#" data-genre="Sci-Fi">Sci-Fi</a>
+      <a href="#" data-genre="Thriller">Thriller</a>
+    </div>
+  </section>
+
+  <section id="tv-series">
+    <h2>TV Series</h2>
+    <div class="card-list">
+
+      <!-- القديمة -->
+      <article class="movie-box" data-searchable
+               data-title="Game of Thrones"
+               data-img="assets/MV5BNGYxOGJkMjItZjVkZC00OGEzLWExNjktOTZmNGZhZmRlMTk2XkEyXkFqcGc@._V1_.jpg"
+               data-story="Noble families fight for control of the Iron Throne while an ancient threat awakens in the north."
+               data-meta='{"Episodes":"73","Seasons":"8","Categories":"Action, Adventure, Drama, Fantasy","Episode Duration":"57 min","Release Year":"2011","Rating":"9/10"}'>
+        <img src="assets/MV5BNGYxOGJkMjItZjVkZC00OGEzLWExNjktOTZmNGZhZmRlMTk2XkEyXkFqcGc@._V1_.jpg" alt="Game of Thrones poster">
+        <h3>Game of Thrones</h3>
+      </article>
+
+      <article class="movie-box" data-searchable
+               data-title="Breaking Bad"
+               data-img="assets/MV5BOWE4NTc3YmYtNmU2Mi00ZjhkLWE1MTItZmM1M2U1ODU3YjFlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+               data-story="A high school chemistry teacher facing a serious crisis starts making drugs with a former student to secure his family's future."
+               data-meta='{"Episodes":"62","Seasons":"5","Categories":"Crime, Drama, Thriller","Episode Duration":"45 min","Release Year":"2008","Rating":"9.5/10"}'>
+        <img src="assets/MV5BOWE4NTc3YmYtNmU2Mi00ZjhkLWE1MTItZmM1M2U1ODU3YjFlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Breaking Bad poster">
+        <h3>Breaking Bad</h3>
+      </article>
+
+      <article class="movie-box" data-searchable
+               data-title="Dark"
+               data-img="assets/MV5BMTUzNjQ2MTY5NV5BMl5BanBnXkFtZTgwOTAzNTQxNDM@._V1_.jpg"
+               data-story="After a child disappears in a small German town, four families uncover secrets that link generations across time."
+               data-meta='{"Episodes":"26","Seasons":"3","Categories":"Crime, Drama, Mystery, Sci-Fi, Thriller","Episode Duration":"60 min","Release Year":"2017","Rating":"8.5/10"}'>
+        <img src="assets/MV5BMTUzNjQ2MTY5NV5BMl5BanBnXkFtZTgwOTAzNTQxNDM@._V1_.jpg" alt="Dark poster">
+        <h3>Dark</h3>
+      </article>
+
+      <article class="movie-box" data-searchable
+               data-title="Better Call Saul"
+               data-img="assets/images-3.jpg"
+               data-story="Years before the events of Breaking Bad, a struggling small-time lawyer slowly becomes the man known as Saul Goodman."
+               data-meta='{"Episodes":"63","Seasons":"6","Categories":"Crime, Drama","Episode Duration":"46 min","Release Year":"2015","Rating":"9/10"}'>
+        <img src="assets/images-3.jpg" alt="Better Call Saul poster">
+        <h3>Better Call Saul</h3>
+      </article>
+
+      <!-- الجديدة -->
+      <article class="movie-box" data-searchable
+               data-title="Stranger Things"
+               data-img="assets/images-8.jpg"
+               data-story="When a boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying forces and one strange little girl."
+               data-meta='{"Episodes":"42","Seasons":"4","Categories":"Drama, Fantasy, Mystery, Sci-Fi, Thriller","Episode Duration":"51 min","Release Year":"2016","Rating":"9/10"}'>
+        <img src="assets/images-8.jpg" alt="Stranger Things poster">
+        <h3>Stranger Things</h3>
+      </article>
+
+      <article class="movie-box" data-searchable
+               data-title="The Last of Us"
+               data-img="assets/images20.jpg"
+               data-story="After a global pandemic destroys civilization, a hardened survivor takes charge of a 14-year-old girl who may be humanity's last hope."
+               data-meta='{"Episodes":"9","Seasons":"1","Categories":"Action, Adventure, Drama, Thriller","Episode Duration":"60 min","Release Year":"2023","Rating":"9/10"}'>
+        <img src="assets/images20.jpg" alt="The Last of Us poster">
+        <h3>The Last of Us</h3>
+      </article>
+
+      <article class="movie-box" data-searchable
+               data-title="Chernobyl"
+               data-img="assets/images-6.jpg"
+               data-story="A dramatization of the 1986 nuclear accident and the sacrifices made to save Europe from an even greater catastrophe."
+               data-meta='{"Episodes":"5","Seasons":"1","Categories":"Drama, Thriller","Episode Duration":"65 min","Release Year":"2019","Rating":"9.5/10"}'>
+        <img src="assets/images-6.jpg" alt="Chernobyl poster">
+        <h3>Chernobyl</h3>
+      </article>
+
+      <article class="movie-box" data-searchable
+               data-title="Peaky Blinders"
+               data-img="assets/images-7.jpg"
+               data-story="A gangster family in 1919 Birmingham, England, led by the ambitious Tommy Shelby, rises to power."
+               data-meta='{"Episodes":"36","Seasons":"6","Categories":"Crime, Drama","Episode Duration":"60 min","Release Year":"2013","Rating":"9/10"}'>
+        <img src="assets/images-7.jpg" alt="Peaky Blinders poster">
+        <h3>Peaky Blinders</h3>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-overlay" data-close></div>
+  <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-close" data-close aria-label="Close">×</button>
+    <div class="modal-body">
+      <img id="modal-img" src="" alt="">
+      <div class="modal-info">
+        <h2 id="modal-title"></h2>
+        <p id="modal-story"></p>
+        <ul id="modal-meta"></ul>
+        <div class="rating-section">
+          <h3>Your Rating</h3>
+          <div class="stars" id="stars" role="radiogroup" aria-label="Rate this title">
+            <span data-value="1" role="radio" aria-label="1 star">★</span>
+            <span data-value="2" role="radio" aria-label="2 stars">★</span>
+            <span data-value="3" role="radio" aria-label="3 stars">★</span>
+            <span data-value="4" role="radio" aria-label="4 stars">★</span>
+            <span data-value="5" role="radio" aria-label="5 stars">★</span>
+          </div>
+          <p id="rating-text">Not rated yet</p>
+          <button id="clear-rating" class="secondary-btn">Clear Rating</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-links">
+    <a href="index.html#categories">Categories</a>
+    <a href="index.html#anime">Anime</a>
+    <a href="index.html#animation">Animation</a>
+    <a href="index.html#tv-series">TV Series</a>
+    <a href="index.html#movies">Movies</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+  <p>&copy; 2026 Yasser Saleh. All rights reserved.</p>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>

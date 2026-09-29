@@ -2,249 +2,292 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Yasser Saleh - CV</title>
+  <title>Film Reviews</title>
 
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="description"
+    content="Read movie reviews and find out which movies are good or bad. See details such as the movie name, reviews, story, and more.">
+  <meta name="keywords" content="reviews, movies, film, TV, story, discover movie reviews">
+  <meta name="author" content="Yasser Saleh">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-    <!-- Navigation -->
+  <header>
+
+    <h1>FILM REVIEWS</h1>
+
     <nav>
-
-        <div class="logo">
-            Yasser Saleh
-        </div>
-
-        <button id="menuButton">Menu</button>
-
-        <ul id="menu">
-            <li><a href="#about">About</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-
+      <a href="index.html" class="home-btn"> Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#anime">Anime</a>
+      <a href="#animation">Animation</a>
+      <a href="#tv-series">TV Series</a>
+      <a href="#movies">Movies</a>
+      <a href="#contact">Contact</a>
     </nav>
 
+    <form id="search-form" role="search">
+      <input type="search" id="search" name="search" placeholder="Search for a movie" autocomplete="off"
+        aria-label="Search for a movie">
+      <button type="submit">Search</button>
+      <button type="button" id="clear-search" class="secondary-btn" hidden>Clear</button>
+    </form>
+    <p id="search-status" class="search-status" aria-live="polite"></p>
 
-    <div class="cv">
+  </header>
 
-        <!-- Header -->
+  <main id="main-content">
 
-        <header>
+    <!-- التصنيفات -->
+    <section id="categories">
+      <h2>Categories</h2>
+      <div class="genre-list">
+        <a href="#movies" data-genre="Action">Action</a>
+        <a href="#movies" data-genre="Comedy">Comedy</a>
+        <a href="#movies" data-genre="Drama">Drama</a>
+        <a href="#movies" data-genre="Mystery">Mystery</a>
+        <a href="#movies" data-genre="Crime">Crime</a>
+        <a href="#movies" data-genre="Romance">Romance</a>
+        <a href="#movies" data-genre="Horror">Horror</a>
+        <a href="#movies" data-genre="Family">Family</a>
+        <a href="#movies" data-genre="War">War</a>
+        <a href="#movies" data-genre="Supernatural">Supernatural</a>
+        <a href="#movies" data-genre="Science Fiction">Science Fiction</a>
+      </div>
+    </section>
 
-            <svg width="100" height="100">
-            <circle cx="50" cy="50" r="40" stroke="black" stroke-width="4" fill="yellow" />
-            </svg>
+    <!-- Anime -->
+    <section id="anime">
+      <h2>Anime</h2>
+      <div class="card-list">
 
+        <article class="movie-box" data-searchable data-title="Attack on Titan"
+          data-img="assets/MV5BZjliODY5MzQtMmViZC00MTZmLWFhMWMtMjMwM2I3OGY1MTRiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+          data-story="Eren Yeager and his friends fight giant, man-eating creatures called Titans and uncover a massive global conspiracy."
+          data-meta='{"Episodes":"89","Seasons":"4","Categories":"Action, Drama, Fantasy, Mystery","Episode Duration":"24 min","Release Year":"2013","Rating":"9/10"}'>
+          <img src="assets/MV5BZjliODY5MzQtMmViZC00MTZmLWFhMWMtMjMwM2I3OGY1MTRiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+            alt="Attack on Titan poster">
+          <h3>Attack on Titan</h3>
+        </article>
 
-            <div class="header-info">
+        <article class="movie-box" data-searchable data-title="Hunter × Hunter" data-img="assets/images.jpg"
+          data-story="A boy named Gon becomes a Hunter to find his father, meeting dangerous and unusual people along the way."
+          data-meta='{"Episodes":"148","Seasons":"1","Categories":"Action, Adventure, Fantasy","Episode Duration":"23 min","Release Year":"2011","Rating":"9/10"}'>
+          <img src="assets/images.jpg" alt="Hunter x Hunter poster">
+          <h3>Hunter × Hunter</h3>
+        </article>
 
-                <h1>Yasser Saleh</h1>
+        <article class="movie-box" data-searchable data-title="Death Note"
+          data-img="assets/MV5BYTgyZDhmMTEtZDFhNi00MTc4LTg3NjUtYWJlNGE5Mzk2NzMxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+          data-story="A student finds a notebook that can kill anyone whose name is written in it, and a genius detective tries to stop him."
+          data-meta='{"Episodes":"37","Seasons":"1","Categories":"Mystery, Thriller, Supernatural","Episode Duration":"23 min","Release Year":"2006","Rating":"9/10"}'>
+          <img src="assets/MV5BYTgyZDhmMTEtZDFhNi00MTc4LTg3NjUtYWJlNGE5Mzk2NzMxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+            alt="Death Note poster">
+          <h3>Death Note</h3>
+        </article>
 
-                <p>Email: yasser@example.com</p>
+        <article class="movie-box" data-searchable data-title="Naruto"
+          data-img="assets/MV5BNTk3MDA1ZjAtNTRhYS00YzNiLTgwOGEtYWRmYTQ3NjA0NTAwXkEyXkFqcGc@._V1_.jpg"
+          data-story="A young ninja who is shunned by his village dreams of becoming its leader, the Hokage."
+          data-meta='{"Episodes":"220","Seasons":"9","Categories":"Action, Adventure, Martial Arts","Episode Duration":"23 min","Release Year":"2002","Rating":"8/10"}'>
+          <img src="assets/MV5BNTk3MDA1ZjAtNTRhYS00YzNiLTgwOGEtYWRmYTQ3NjA0NTAwXkEyXkFqcGc@._V1_.jpg"
+            alt="Naruto poster">
+          <h3>Naruto</h3>
+        </article>
 
-                <p>Phone: 000-000-0000</p>
+      </div>
+      <a href="anime.html" class="more-btn">More Anime →</a>
+    </section>
 
+    <!-- Animation -->
+    <section id="animation">
+      <h2>Animation</h2>
+      <div class="card-list">
+
+        <article class="movie-box" data-searchable data-title="Rick and Morty" data-img="assets/images-1.jpg"
+          data-story="A mad scientist drags his anxious grandson through alternate universes on dangerous adventures."
+          data-meta='{"Episodes":"91","Seasons":"9","Categories":"Animation, Adventure, Comedy, Sci-Fi","Episode Duration":"23 min","Release Year":"2013","Rating":"9/10"}'>
+          <img src="assets/images-1.jpg" alt="Rick and Morty poster">
+          <h3>Rick and Morty</h3>
+        </article>
+
+        <article class="movie-box" data-searchable data-title="South Park"
+          data-img="assets/MV5BNTBlMzA3ZTUtODZjNi00NTM0LWExMjMtNjJhYzA3YTkwMWYwXkEyXkFqcGc@._V1_.jpg"
+          data-story="Four boys, Stan, Kyle, Cartman and Kenny, get into absurd trouble in a small Colorado town."
+          data-meta='{"Episodes":"339","Seasons":"29","Categories":"Animation, Comedy","Episode Duration":"22 min","Release Year":"1997","Rating":"8.5/10"}'>
+          <img src="assets/MV5BNTBlMzA3ZTUtODZjNi00NTM0LWExMjMtNjJhYzA3YTkwMWYwXkEyXkFqcGc@._V1_.jpg"
+            alt="South Park poster">
+          <h3>South Park</h3>
+        </article>
+
+        <article class="movie-box" data-searchable data-title="Cars (Lightning McQueen)" data-img="assets/images-2.jpg"
+          data-story="A hotshot race car named Lightning McQueen gets stranded in a small town and learns there is more to life than winning."
+          data-meta='{"Categories":"Animation, Adventure, Comedy","Duration":"117 min","Release Year":"2006","Rating":"7/10"}'>
+          <img src="assets/images-2.jpg" alt="Cars poster">
+          <h3>Cars (Lightning McQueen)</h3>
+        </article>
+
+        <article class="movie-box" data-searchable data-title="The Pink Panther"
+          data-img="assets/MV5BOGFkZjA0ZjItOGQ3Yi00NjYwLWJlNTctNzI3ODZiNWExZmQ1XkEyXkFqcGc@._V1_.jpg"
+          data-story="A silent, stylish pink panther gets into comic trouble in every short, often clashing with the clumsy Inspector."
+          data-meta='{"Episodes":"...","Seasons":"...","Categories":"Animation, Comedy, Family","Episode Duration":"22 min","Release Year":"1969","Rating":"7.5/10"}'>
+          <img src="assets/MV5BOGFkZjA0ZjItOGQ3Yi00NjYwLWJlNTctNzI3ODZiNWExZmQ1XkEyXkFqcGc@._V1_.jpg"
+            alt="Pink Panther poster">
+          <h3>The Pink Panther</h3>
+        </article>
+
+      </div>
+      <a href="animation.html" class="more-btn">More Animation →</a>
+    </section>
+
+    <!-- TV Series -->
+    <section id="tv-series">
+      <h2>TV Series</h2>
+      <div class="card-list">
+
+        <article class="movie-box" data-searchable data-title="Game of Thrones"
+          data-img="assets/MV5BNGYxOGJkMjItZjVkZC00OGEzLWExNjktOTZmNGZhZmRlMTk2XkEyXkFqcGc@._V1_.jpg"
+          data-story="Noble families fight for control of the Iron Throne while an ancient threat awakens in the north."
+          data-meta='{"Episodes":"73","Seasons":"8","Categories":"Action, Adventure, Drama, Fantasy","Episode Duration":"57 min","Release Year":"2011","Rating":"9/10"}'>
+          <img src="assets/MV5BNGYxOGJkMjItZjVkZC00OGEzLWExNjktOTZmNGZhZmRlMTk2XkEyXkFqcGc@._V1_.jpg"
+            alt="Game of Thrones poster">
+          <h3>Game of Thrones</h3>
+        </article>
+
+        <article class="movie-box" data-searchable data-title="Breaking Bad"
+          data-img="assets/MV5BOWE4NTc3YmYtNmU2Mi00ZjhkLWE1MTItZmM1M2U1ODU3YjFlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+          data-story="A high school chemistry teacher facing a serious crisis starts making drugs with a former student to secure his family's future."
+          data-meta='{"Episodes":"62","Seasons":"5","Categories":"Crime, Drama, Thriller","Episode Duration":"45 min","Release Year":"2008","Rating":"9.5/10"}'>
+          <img src="assets/MV5BOWE4NTc3YmYtNmU2Mi00ZjhkLWE1MTItZmM1M2U1ODU3YjFlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+            alt="Breaking Bad poster">
+          <h3>Breaking Bad</h3>
+        </article>
+
+        <article class="movie-box" data-searchable data-title="Dark"
+          data-img="assets/MV5BMTUzNjQ2MTY5NV5BMl5BanBnXkFtZTgwOTAzNTQxNDM@._V1_.jpg"
+          data-story="After a child disappears in a small German town, four families uncover secrets that link generations across time."
+          data-meta='{"Episodes":"26","Seasons":"3","Categories":"Crime, Drama, Mystery, Sci-Fi, Thriller","Episode Duration":"60 min","Release Year":"2017","Rating":"8.5/10"}'>
+          <img src="assets/MV5BMTUzNjQ2MTY5NV5BMl5BanBnXkFtZTgwOTAzNTQxNDM@._V1_.jpg" alt="Dark poster">
+          <h3>Dark</h3>
+        </article>
+
+        <article class="movie-box" data-searchable data-title="Better Call Saul" data-img="assets/images-3.jpg"
+          data-story="Years before the events of Breaking Bad, a struggling small-time lawyer slowly becomes the man known as Saul Goodman."
+          data-meta='{"Episodes":"63","Seasons":"6","Categories":"Crime, Drama","Episode Duration":"46 min","Release Year":"2015","Rating":"9/10"}'>
+          <img src="assets/images-3.jpg" alt="Better Call Saul poster">
+          <h3>Better Call Saul</h3>
+        </article>
+
+      </div>
+      <a href="tv.html" class="more-btn">More TV Series →</a>
+    </section>
+
+    <!-- Movies -->
+    <section id="movies">
+      <h2>Movies</h2>
+      <div class="card-list">
+
+        <article class="movie-box" data-searchable data-title="The Shawshank Redemption"
+          data-img="assets/images22.jpg"
+          data-story="A banker is sent to prison for a crime he says he did not commit, and builds an unlikely friendship inside."
+          data-meta='{"Categories":"Drama","Duration":"142 min","Release Year":"1994","Rating":"9.5/10"}'>
+          <img src="assets/images22.jpg" alt="The Shawshank Redemption poster">
+          <h3>The Shawshank Redemption</h3>
+        </article>
+
+        <article class="movie-box" data-searchable data-title="Joker" data-img="assets/images-4.jpg"
+          data-story="A struggling comedian in Gotham City slowly descends into madness and becomes a symbol of chaos."
+          data-meta='{"Categories":"Crime, Drama, Thriller","Duration":"122 min","Release Year":"2019","Rating":"8.5/10"}'>
+          <img src="assets/images-4.jpg" alt="Joker poster">
+          <h3>Joker</h3>
+        </article>
+
+        <article class="movie-box" data-searchable data-title="Parasite"
+          data-img="assets/MV5BYjk1Y2U4MjQtY2ZiNS00OWQyLWI3MmYtZWUwNmRjYWRiNWNhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+          data-story="A poor family slowly works its way into the lives of a wealthy household."
+          data-meta='{"Categories":"Drama, Thriller","Duration":"132 min","Release Year":"2019","Rating":"8.5/10"}'>
+          <img src="assets/MV5BYjk1Y2U4MjQtY2ZiNS00OWQyLWI3MmYtZWUwNmRjYWRiNWNhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+            alt="Parasite poster">
+          <h3>Parasite</h3>
+        </article>
+
+        <article class="movie-box" data-searchable data-title="Interstellar"
+          data-img="assets/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+          data-story="A team of explorers travels through a wormhole in space to find a new home for humanity."
+          data-meta='{"Categories":"Adventure, Drama, Sci-Fi","Duration":"169 min","Release Year":"2014","Rating":"9/10"}'>
+          <img src="assets/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+            alt="Interstellar poster">
+          <h3>Interstellar</h3>
+        </article>
+
+      </div>
+      <a href="movies.html" class="more-btn">More Movies →</a>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>Have a problem, a question, or a suggestion? Reach out anytime.</p>
+      <div class="contact-info">
+        <p><strong>Name:</strong> Yasser Saleh</p>
+        <p><strong>Phone:</strong> <a href="tel:0501234567">0501234567</a></p>
+        <p><strong>Email:</strong> <a href="mailto:yasser@gmail.com">yasser@gmail.com</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====== النافذة المنبثقة ====== -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal-overlay" data-close></div>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" data-close aria-label="Close">×</button>
+      <div class="modal-body">
+        <img id="modal-img" src="" alt="">
+        <div class="modal-info">
+          <h2 id="modal-title"></h2>
+          <p id="modal-story"></p>
+          <ul id="modal-meta"></ul>
+
+          <div class="rating-section">
+            <h3>Your Rating</h3>
+            <div class="stars" id="stars" role="radiogroup" aria-label="Rate this title">
+              <span data-value="1" role="radio" aria-label="1 star">★</span>
+              <span data-value="2" role="radio" aria-label="2 stars">★</span>
+              <span data-value="3" role="radio" aria-label="3 stars">★</span>
+              <span data-value="4" role="radio" aria-label="4 stars">★</span>
+              <span data-value="5" role="radio" aria-label="5 stars">★</span>
+              <span data-value="6" role="radio" aria-label="6 stars">★</span>
+              <span data-value="7" role="radio" aria-label="7 stars">★</span>
+              <span data-value="8" role="radio" aria-label="8 stars">★</span>
+              <span data-value="9" role="radio" aria-label="9 stars">★</span>
+              <span data-value="10" role="radio" aria-label="10 stars">★</span>
             </div>
-
-        </header>
-
-
-        <!-- About Me -->
-
-        <section id="about">
-
-            <h2>About Me</h2>
-
-            <p>
-                I am an Information Technology student interested in
-                programming, web development, and new technologies.
-            </p>
-
-        </section>
-
-
-        <!-- Education -->
-
-        <section id="education">
-
-            <h2>Education</h2>
-
-            <h3>Information Technology</h3>
-
-            <p>University Student</p>
-
-        </section>
-
-
-        <!-- Projects (Carousel) -->
-
-        <section id="projects">
-
-            <h2>Projects</h2>
-
-            <div class="slideshow-container">
-
-                <div class="mySlides fade">
-                    <div class="numbertext">1 / 3</div>
-                    <img src="https://picsum.photos/id/180/1000/400" alt="Flight Booking Website">
-                    <div class="text">Flight Booking Website</div>
-                </div>
-
-                <div class="mySlides fade">
-                    <div class="numbertext">2 / 3</div>
-                    <img src="https://picsum.photos/id/60/1000/400" alt="Student Management System">
-                    <div class="text">Student Management System</div>
-                </div>
-
-                <div class="mySlides fade">
-                    <div class="numbertext">3 / 3</div>
-                    <img src="https://picsum.photos/id/119/1000/400" alt="Personal Portfolio Site">
-                    <div class="text">Personal Portfolio Site</div>
-                </div>
-
-                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-                <a class="next" onclick="plusSlides(1)">&#10095;</a>
-
-            </div>
-
-            <div class="dots-container">
-                <span class="dot" onclick="currentSlide(1)"></span>
-                <span class="dot" onclick="currentSlide(2)"></span>
-                <span class="dot" onclick="currentSlide(3)"></span>
-            </div>
-
-        </section>
-
-
-        <!-- Skills -->
-
-        <section id="skills">
-
-            <h2>Skills</h2>
-
-            <p>HTML</p>
-
-            <p>CSS</p>
-
-            <p>JavaScript</p>
-
-            <p>Programming</p>
-
-        </section>
-
-
-        <!-- Languages -->
-
-        <section>
-
-            <h2>Languages</h2>
-
-            <p><b>Arabic:</b> Native</p>
-
-            <p><b>English:</b> Good</p>
-
-        </section>
-
-
-        <!-- Activities -->
-
-        <section>
-
-            <h2>Activities</h2>
-
-            <p>Volunteer at University Events</p>
-
-            <p>Programming Club Member</p>
-
-        </section>
-
-
-        <!-- Contact Me -->
-
-        <section id="contact">
-
-            <h2>Contact Me</h2>
-
-            <form id="contactForm" novalidate>
-
-                <label for="name">Name</label>
-                <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    placeholder="Your full name"
-                    pattern="[A-Za-z ]{2,40}"
-                    title="2-40 letters and spaces only"
-                    required>
-
-                <label for="email">Email</label>
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="you@example.com"
-                    pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
-                    title="Enter a valid email address"
-                    required>
-
-                <label for="phone">Phone</label>
-                <input
-                    type="tel"
-                    id="phone"
-                    name="phone"
-                    placeholder="000-000-0000"
-                    pattern="[0-9-]{7,15}"
-                    title="7-15 digits, dashes allowed"
-                    required>
-
-                <label for="message">Message</label>
-                <textarea
-                    id="message"
-                    name="message"
-                    rows="5"
-                    placeholder="Write your message here"
-                    minlength="10"
-                    required></textarea>
-
-                <button type="submit">Send</button>
-
-                <p id="formStatus"></p>
-
-            </form>
-
-        </section>
-
-
-        <!-- Visitors -->
-
-        <section id="visitors">
-
-            <h2>Website Visitors</h2>
-
-            <p>Number of visits: <span id="visitorCount">0</span></p>
-
-        </section>
-
-
+            <p id="rating-text">Not rated yet</p>
+            <button id="clear-rating" class="secondary-btn">Clear Rating</button>
+          </div>
+        </div>
+      </div>
     </div>
+  </div>
 
+  <!-- ========== الفوتر ========== -->
+  <footer>
+    <div class="footer-links"><a href="#categories">Categories</a><a href="#anime">Anime</a><a
+        href="#animation">Animation</a><a href="#tv-series">TV Series</a><a href="#movies">Movies</a><a
+        href="#contact">Contact</a></div>
+    <p>&copy; 2026 Yasser Saleh. All rights reserved.</p>
+    <p>For problems, inquiries, or suggestions, contact us at <a href="mailto:yasser@gmail.com">yasser@gmail.com</a>.
+    </p>
+  </footer>
 
-    <!-- Go To Top -->
-
-    <button id="topButton">
-        Go to Top
-    </button>
-
-
-    <script src="script.js"></script>
-
+  <script src="script.js" defer></script>
 </body>
 
 </html>

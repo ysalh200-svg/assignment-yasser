@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Anime film and TV reviews.">
+    <title>Anime | Film Reviews</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header>
+        <h1>FILM REVIEWS</h1>
+        <nav>
+    <a href="index.html" class="home-btn"> Home</a>
+            <a href="index.html#categories">Categories</a>
+            <a href="index.html#anime">Anime</a>
+            <a href="index.html#animation">Animation</a>
+            <a href="index.html#tv-series">TV Series</a>
+            <a href="index.html#movies">Movies</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <form id="search-form" role="search">
+            <input type="search" id="search" name="search" placeholder="Search anime..." autocomplete="off"
+                aria-label="Search anime">
+            <button type="submit">Search</button>
+            <button type="button" id="clear-search" class="secondary-btn" hidden>Clear</button>
+        </form>
+        <p id="search-status" class="search-status" aria-live="polite"></p>
+    </header>
+
+    <main id="main-content">
+
+        <!-- التصنيفات -->
+        <section id="categories">
+            <h2>Categories</h2>
+            <div class="genre-list">
+                <a href="#" data-genre="Action">Action</a>
+                <a href="#" data-genre="Adventure">Adventure</a>
+                <a href="#" data-genre="Comedy">Comedy</a>
+                <a href="#" data-genre="Drama">Drama</a>
+                <a href="#" data-genre="Fantasy">Fantasy</a>
+                <a href="#" data-genre="Mystery">Mystery</a>
+                <a href="#" data-genre="Supernatural">Supernatural</a>
+                <a href="#" data-genre="Thriller">Thriller</a>
+                <a href="#" data-genre="Martial Arts">Martial Arts</a>
+            </div>
+        </section>
+
+        <!-- Anime -->
+        <section id="anime">
+            <h2>Anime</h2>
+            <div class="card-list">
+
+                <!-- ===== القديمة ===== -->
+                <article class="movie-box" data-searchable data-title="Attack on Titan"
+                    data-img="assets/MV5BZjliODY5MzQtMmViZC00MTZmLWFhMWMtMjMwM2I3OGY1MTRiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                    data-story="Eren Yeager and his friends fight giant, man-eating creatures called Titans and uncover a massive global conspiracy."
+                    data-meta='{"Episodes":"89","Seasons":"4","Categories":"Action, Drama, Fantasy, Mystery","Episode Duration":"24 min","Release Year":"2013","Rating":"9/10"}'>
+                    <img src="assets/MV5BZjliODY5MzQtMmViZC00MTZmLWFhMWMtMjMwM2I3OGY1MTRiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="Attack on Titan poster">
+                    <h3>Attack on Titan</h3>
+                </article>
+
+                <article class="movie-box" data-searchable data-title="Hunter × Hunter" data-img="assets/images.jpg"
+                    data-story="A boy named Gon becomes a Hunter to find his father, meeting dangerous and unusual people along the way."
+                    data-meta='{"Episodes":"148","Seasons":"1","Categories":"Action, Adventure, Fantasy","Episode Duration":"23 min","Release Year":"2011","Rating":"9/10"}'>
+                    <img src="assets/images.jpg" alt="Hunter x Hunter poster">
+                    <h3>Hunter × Hunter</h3>
+                </article>
+
+                <article class="movie-box" data-searchable data-title="Death Note"
+                    data-img="assets/MV5BYTgyZDhmMTEtZDFhNi00MTc4LTg3NjUtYWJlNGE5Mzk2NzMxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                    data-story="A student finds a notebook that can kill anyone whose name is written in it, and a genius detective tries to stop him."
+                    data-meta='{"Episodes":"37","Seasons":"1","Categories":"Mystery, Thriller, Supernatural","Episode Duration":"23 min","Release Year":"2006","Rating":"9/10"}'>
+                    <img src="assets/MV5BYTgyZDhmMTEtZDFhNi00MTc4LTg3NjUtYWJlNGE5Mzk2NzMxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="Death Note poster">
+                    <h3>Death Note</h3>
+                </article>
+
+                <article class="movie-box" data-searchable data-title="Naruto"
+                    data-img="assets/MV5BNTk3MDA1ZjAtNTRhYS00YzNiLTgwOGEtYWRmYTQ3NjA0NTAwXkEyXkFqcGc@._V1_.jpg"
+                    data-story="A young ninja who is shunned by his village dreams of becoming its leader, the Hokage."
+                    data-meta='{"Episodes":"220","Seasons":"9","Categories":"Action, Adventure, Martial Arts","Episode Duration":"23 min","Release Year":"2002","Rating":"8/10"}'>
+                    <img src="assets/MV5BNTk3MDA1ZjAtNTRhYS00YzNiLTgwOGEtYWRmYTQ3NjA0NTAwXkEyXkFqcGc@._V1_.jpg"
+                        alt="Naruto poster">
+                    <h3>Naruto</h3>
+                </article>
+
+                <!-- ===== الجديدة ===== -->
+                <article class="movie-box" data-searchable data-title="Fullmetal Alchemist: Brotherhood"
+                    data-img="assets/images-13.jpg"
+                    data-story="Two brothers use alchemy to search for the Philosopher's Stone after a failed ritual costs them their bodies."
+                    data-meta='{"Episodes":"64","Seasons":"1","Categories":"Action, Adventure, Drama, Fantasy","Episode Duration":"24 min","Release Year":"2009","Rating":"9.5/10"}'>
+                    <img src="assets/images-13.jpg" alt="Fullmetal Alchemist Brotherhood poster">
+                    <h3>Fullmetal Alchemist: Brotherhood</h3>
+                </article>
+
+                <article class="movie-box" data-searchable data-title="Demon Slayer" data-img="assets/images-14.jpg"
+                    data-story="Tanjiro becomes a demon slayer to avenge his family and cure his sister, who was turned into a demon."
+                    data-meta='{"Episodes":"63","Seasons":"4","Categories":"Action, Supernatural, Fantasy","Episode Duration":"23 min","Release Year":"2019","Rating":"9/10"}'>
+                    <img src="assets/images-14.jpg" alt="Demon Slayer poster">
+                    <h3>Demon Slayer</h3>
+                </article>
+
+                <article class="movie-box" data-searchable data-title="Jujutsu Kaisen" data-img="assets/images-12.jpg"
+                    data-story="Yuji Itadori swallows a cursed finger and joins a secret school of Jujutsu sorcerers to fight curses."
+                    data-meta='{"Episodes":"47","Seasons":"2","Categories":"Action, Supernatural, Fantasy","Episode Duration":"24 min","Release Year":"2020","Rating":"9/10"}'>
+                    <img src="assets/images-12.jpg" alt="Jujutsu Kaisen poster">
+                    <h3>Jujutsu Kaisen</h3>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ====== النافذة المنبثقة ====== -->
+    <div id="modal" class="modal" hidden>
+        <div class="modal-overlay" data-close></div>
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button class="modal-close" data-close aria-label="Close">×</button>
+            <div class="modal-body">
+                <img id="modal-img" src="" alt="">
+                <div class="modal-info">
+                    <h2 id="modal-title"></h2>
+                    <p id="modal-story"></p>
+                    <ul id="modal-meta"></ul>
+
+                    <div class="rating-section">
+                        <h3>Your Rating</h3>
+                        <div class="stars" id="stars" role="radiogroup" aria-label="Rate this title">
+                            <span data-value="1" role="radio" aria-label="1 star">★</span>
+                            <span data-value="2" role="radio" aria-label="2 stars">★</span>
+                            <span data-value="3" role="radio" aria-label="3 stars">★</span>
+                            <span data-value="4" role="radio" aria-label="4 stars">★</span>
+                            <span data-value="5" role="radio" aria-label="5 stars">★</span>
+                        </div>
+                        <p id="rating-text">Not rated yet</p>
+                        <button id="clear-rating" class="secondary-btn">Clear Rating</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-links">
+            <a href="index.html#categories">Categories</a>
+            <a href="index.html#anime">Anime</a>
+            <a href="index.html#animation">Animation</a>
+            <a href="index.html#tv-series">TV Series</a>
+            <a href="index.html#movies">Movies</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+        <p>&copy; 2026 Yasser Saleh. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>

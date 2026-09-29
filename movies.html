@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Movies film and TV reviews.">
+<title>Movies | Film Reviews</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+<header>
+  <h1>FILM REVIEWS</h1>
+  <nav>
+<a href="index.html" class="home-btn"> Home</a>
+    <a href="index.html#categories">Categories</a>
+    <a href="index.html#anime">Anime</a>
+    <a href="index.html#animation">Animation</a>
+    <a href="index.html#tv-series">TV Series</a>
+    <a href="index.html#movies">Movies</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+  <form id="search-form" role="search">
+    <input type="search" id="search" name="search" placeholder="Search movies..." autocomplete="off" aria-label="Search movies">
+    <button type="submit">Search</button>
+    <button type="button" id="clear-search" class="secondary-btn" hidden>Clear</button>
+  </form>
+  <p id="search-status" class="search-status" aria-live="polite"></p>
+</header>
+
+<main id="main-content">
+
+  <section id="categories">
+    <h2>Categories</h2>
+    <div class="genre-list">
+      <a href="#" data-genre="Action">Action</a>
+      <a href="#" data-genre="Adventure">Adventure</a>
+      <a href="#" data-genre="Comedy">Comedy</a>
+      <a href="#" data-genre="Crime">Crime</a>
+      <a href="#" data-genre="Drama">Drama</a>
+      <a href="#" data-genre="Horror">Horror</a>
+      <a href="#" data-genre="Romance">Romance</a>
+      <a href="#" data-genre="Sci-Fi">Sci-Fi</a>
+      <a href="#" data-genre="Thriller">Thriller</a>
+    </div>
+  </section>
+
+  <section id="movies">
+    <h2>Movies</h2>
+    <div class="card-list">
+
+      <!-- القديمة -->
+      <article class="movie-box" data-searchable
+               data-title="The Shawshank Redemption"
+               data-img="assets/images22.jpg"
+               data-story="A banker is sent to prison for a crime he says he did not commit, and builds an unlikely friendship inside."
+               data-meta='{"Categories":"Drama","Duration":"142 min","Release Year":"1994","Rating":"9.5/10"}'>
+        <img src="assets/images22.jpg" alt="The Shawshank Redemption poster">
+        <h3>The Shawshank Redemption</h3>
+      </article>
+
+      <article class="movie-box" data-searchable
+               data-title="Joker"
+               data-img="assets/images-4.jpg"
+               data-story="A struggling comedian in Gotham City slowly descends into madness and becomes a symbol of chaos."
+               data-meta='{"Categories":"Crime, Drama, Thriller","Duration":"122 min","Release Year":"2019","Rating":"8.5/10"}'>
+        <img src="assets/images-4.jpg" alt="Joker poster">
+        <h3>Joker</h3>
+      </article>
+
+      <article class="movie-box" data-searchable
+               data-title="Parasite"
+               data-img="assets/MV5BYjk1Y2U4MjQtY2ZiNS00OWQyLWI3MmYtZWUwNmRjYWRiNWNhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+               data-story="A poor family slowly works its way into the lives of a wealthy household."
+               data-meta='{"Categories":"Drama, Thriller","Duration":"132 min","Release Year":"2019","Rating":"8.5/10"}'>
+        <img src="assets/MV5BYjk1Y2U4MjQtY2ZiNS00OWQyLWI3MmYtZWUwNmRjYWRiNWNhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Parasite poster">
+        <h3>Parasite</h3>
+      </article>
+
+      <article class="movie-box" data-searchable
+               data-title="Interstellar"
+               data-img="assets/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+               data-story="A team of explorers travels through a wormhole in space to find a new home for humanity."
+               data-meta='{"Categories":"Adventure, Drama, Sci-Fi","Duration":"169 min","Release Year":"2014","Rating":"9/10"}'>
+        <img src="assets/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Interstellar poster">
+        <h3>Interstellar</h3>
+      </article>
+
+      <!-- الجديدة -->
+      <article class="movie-box" data-searchable
+               data-title="The Dark Knight"
+               data-img="assets/images-17.jpg"
+               data-story="Batman faces the Joker, a criminal mastermind who plunges Gotham into chaos and forces the hero to confront his own limits."
+               data-meta='{"Categories":"Action, Crime, Drama, Thriller","Duration":"152 min","Release Year":"2008","Rating":"9.5/10"}'>
+        <img src="assets/images-17.jpg" alt="The Dark Knight poster">
+        <h3>The Dark Knight</h3>
+      </article>
+
+      <article class="movie-box" data-searchable
+               data-title="Inception"
+               data-img="assets/images-16.jpg"
+               data-story="A thief who steals secrets through dream-sharing technology is given a chance to have his past erased if he can plant an idea in someone's mind."
+               data-meta='{"Categories":"Action, Adventure, Sci-Fi, Thriller","Duration":"148 min","Release Year":"2010","Rating":"9/10"}'>
+        <img src="assets/images-16.jpg" alt="Inception poster">
+        <h3>Inception</h3>
+      </article>
+
+      <article class="movie-box" data-searchable
+               data-title="The Godfather"
+               data-img="assets/images-15.jpg"
+               data-story="The aging patriarch of an organized crime dynasty transfers control of his empire to his reluctant youngest son."
+               data-meta='{"Categories":"Crime, Drama","Duration":"175 min","Release Year":"1972","Rating":"9.5/10"}'>
+        <img src="assets/images-15.jpg" alt="The Godfather poster">
+        <h3>The Godfather</h3>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-overlay" data-close></div>
+  <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-close" data-close aria-label="Close">×</button>
+    <div class="modal-body">
+      <img id="modal-img" src="" alt="">
+      <div class="modal-info">
+        <h2 id="modal-title"></h2>
+        <p id="modal-story"></p>
+        <ul id="modal-meta"></ul>
+        <div class="rating-section">
+          <h3>Your Rating</h3>
+          <div class="stars" id="stars" role="radiogroup" aria-label="Rate this title">
+            <span data-value="1" role="radio" aria-label="1 star">★</span>
+            <span data-value="2" role="radio" aria-label="2 stars">★</span>
+            <span data-value="3" role="radio" aria-label="3 stars">★</span>
+            <span data-value="4" role="radio" aria-label="4 stars">★</span>
+            <span data-value="5" role="radio" aria-label="5 stars">★</span>
+          </div>
+          <p id="rating-text">Not rated yet</p>
+          <button id="clear-rating" class="secondary-btn">Clear Rating</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-links">
+    <a href="index.html#categories">Categories</a>
+    <a href="index.html#anime">Anime</a>
+    <a href="index.html#animation">Animation</a>
+    <a href="index.html#tv-series">TV Series</a>
+    <a href="index.html#movies">Movies</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+  <p>&copy; 2026 Yasser Saleh. All rights reserved.</p>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>

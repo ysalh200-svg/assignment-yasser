@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Animation film and TV reviews.">
+<title>Animation | Film Reviews</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+<header>
+  <h1>FILM REVIEWS</h1>
+  <nav>
+ <a href="index.html" class="home-btn"> Home</a>
+    <a href="index.html#categories">Categories</a>
+    <a href="index.html#anime">Anime</a>
+    <a href="index.html#animation">Animation</a>
+    <a href="index.html#tv-series">TV Series</a>
+    <a href="index.html#movies">Movies</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+  <form id="search-form" role="search">
+    <input type="search" id="search" name="search" placeholder="Search animation..." autocomplete="off" aria-label="Search animation">
+    <button type="submit">Search</button>
+    <button type="button" id="clear-search" class="secondary-btn" hidden>Clear</button>
+  </form>
+  <p id="search-status" class="search-status" aria-live="polite"></p>
+</header>
+
+<main id="main-content">
+
+  <section id="categories">
+    <h2>Categories</h2>
+    <div class="genre-list">
+      <a href="#" data-genre="Animation">Animation</a>
+      <a href="#" data-genre="Adventure">Adventure</a>
+      <a href="#" data-genre="Comedy">Comedy</a>
+      <a href="#" data-genre="Family">Family</a>
+      <a href="#" data-genre="Fantasy">Fantasy</a>
+      <a href="#" data-genre="Sci-Fi">Sci-Fi</a>
+    </div>
+  </section>
+
+  <section id="animation">
+    <h2>Animation</h2>
+    <div class="card-list">
+
+      <!-- القديمة -->
+      <article class="movie-box" data-searchable
+               data-title="Rick and Morty"
+               data-img="assets/images-1.jpg"
+               data-story="A mad scientist drags his anxious grandson through alternate universes on dangerous adventures."
+               data-meta='{"Episodes":"91","Seasons":"9","Categories":"Animation, Adventure, Comedy, Sci-Fi","Episode Duration":"23 min","Release Year":"2013","Rating":"9/10"}'>
+        <img src="assets/images-1.jpg" alt="Rick and Morty poster">
+        <h3>Rick and Morty</h3>
+      </article>
+
+      <article class="movie-box" data-searchable
+               data-title="South Park"
+               data-img="assets/MV5BNTBlMzA3ZTUtODZjNi00NTM0LWExMjMtNjJhYzA3YTkwMWYwXkEyXkFqcGc@._V1_.jpg"
+               data-story="Four boys, Stan, Kyle, Cartman and Kenny, get into absurd trouble in a small Colorado town."
+               data-meta='{"Episodes":"339","Seasons":"29","Categories":"Animation, Comedy","Episode Duration":"22 min","Release Year":"1997","Rating":"8.5/10"}'>
+        <img src="assets/MV5BNTBlMzA3ZTUtODZjNi00NTM0LWExMjMtNjJhYzA3YTkwMWYwXkEyXkFqcGc@._V1_.jpg" alt="South Park poster">
+        <h3>South Park</h3>
+      </article>
+
+      <article class="movie-box" data-searchable
+               data-title="Cars (Lightning McQueen)"
+               data-img="assets/images-2.jpg"
+               data-story="A hotshot race car named Lightning McQueen gets stranded in a small town and learns there is more to life than winning."
+               data-meta='{"Categories":"Animation, Adventure, Comedy","Duration":"117 min","Release Year":"2006","Rating":"7/10"}'>
+        <img src="assets/images-2.jpg" alt="Cars poster">
+        <h3>Cars (Lightning McQueen)</h3>
+      </article>
+
+      <article class="movie-box" data-searchable
+               data-title="The Pink Panther"
+               data-img="assets/MV5BOGFkZjA0ZjItOGQ3Yi00NjYwLWJlNTctNzI3ODZiNWExZmQ1XkEyXkFqcGc@._V1_.jpg"
+               data-story="A silent, stylish pink panther gets into comic trouble in every short, often clashing with the clumsy Inspector."
+               data-meta='{"Episodes":"...","Seasons":"...","Categories":"Animation, Comedy, Family","Episode Duration":"22 min","Release Year":"1969","Rating":"7.5/10"}'>
+        <img src="assets/MV5BOGFkZjA0ZjItOGQ3Yi00NjYwLWJlNTctNzI3ODZiNWExZmQ1XkEyXkFqcGc@._V1_.jpg" alt="Pink Panther poster">
+        <h3>The Pink Panther</h3>
+      </article>
+
+      <!-- الجديدة -->
+      <article class="movie-box" data-searchable
+               data-title="Toy Story"
+               data-img="assets/images-10.jpg"
+               data-story="A cowboy doll is threatened when a new spaceman figure supplants him as top toy in a boy's room."
+               data-meta='{"Categories":"Animation, Adventure, Comedy, Family","Duration":"81 min","Release Year":"1995","Rating":"8.5/10"}'>
+        <img src="assets/images-10.jpg" alt="Toy Story poster">
+        <h3>Toy Story</h3>
+      </article>
+
+      <article class="movie-box" data-searchable
+               data-title="Spider-Man: Into the Spider-Verse"
+               data-img="assets/images-11.jpg"
+               data-story="Teen Miles Morales becomes Spider-Man and joins other Spider-People from parallel dimensions to save the multiverse."
+               data-meta='{"Categories":"Animation, Action, Adventure, Sci-Fi","Duration":"117 min","Release Year":"2018","Rating":"9/10"}'>
+        <img src="assets/images-11.jpg" alt="Spider-Verse poster">
+        <h3>Spider-Man: Into the Spider-Verse</h3>
+      </article>
+
+      <article class="movie-box" data-searchable
+               data-title="Avatar: The Last Airbender"
+               data-img="assets/images0.jpg"
+               data-story="A young Avatar must master all four elements to stop the Fire Nation from conquering the world."
+               data-meta='{"Episodes":"61","Seasons":"3","Categories":"Animation, Adventure, Fantasy","Episode Duration":"23 min","Release Year":"2005","Rating":"9.5/10"}'>
+        <img src="assets/images0.jpg" alt="Avatar The Last Airbender poster">
+        <h3>Avatar: The Last Airbender</h3>
+      </article>
+
+      <article class="movie-box" data-searchable
+               data-title="Arcane"
+               data-img="assets/images-9.jpg"
+               data-story="Two sisters on opposite sides of a war between a wealthy city and its oppressed underworld fight for what they believe in."
+               data-meta='{"Episodes":"18","Seasons":"2","Categories":"Animation, Action, Drama, Fantasy","Episode Duration":"40 min","Release Year":"2021","Rating":"9.5/10"}'>
+        <img src="assets/images-9.jpg" alt="Arcane poster">
+        <h3>Arcane</h3>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-overlay" data-close></div>
+  <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-close" data-close aria-label="Close">×</button>
+    <div class="modal-body">
+      <img id="modal-img" src="" alt="">
+      <div class="modal-info">
+        <h2 id="modal-title"></h2>
+        <p id="modal-story"></p>
+        <ul id="modal-meta"></ul>
+        <div class="rating-section">
+          <h3>Your Rating</h3>
+          <div class="stars" id="stars" role="radiogroup" aria-label="Rate this title">
+            <span data-value="1" role="radio" aria-label="1 star">★</span>
+            <span data-value="2" role="radio" aria-label="2 stars">★</span>
+            <span data-value="3" role="radio" aria-label="3 stars">★</span>
+            <span data-value="4" role="radio" aria-label="4 stars">★</span>
+            <span data-value="5" role="radio" aria-label="5 stars">★</span>
+          </div>
+          <p id="rating-text">Not rated yet</p>
+          <button id="clear-rating" class="secondary-btn">Clear Rating</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-links">
+    <a href="index.html#categories">Categories</a>
+    <a href="index.html#anime">Anime</a>
+    <a href="index.html#animation">Animation</a>
+    <a href="index.html#tv-series">TV Series</a>
+    <a href="index.html#movies">Movies</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+  <p>&copy; 2026 Yasser Saleh. All rights reserved.</p>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
